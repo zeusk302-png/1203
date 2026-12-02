@@ -346,6 +346,15 @@ main ul{padding-left:22px}
 
 .mine .check a:hover{color:var(--pri)!important}
 section h3:not(:has(.c)){margin-top:28px}
+
+.rhwp-links{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:12px 0}
+.rhwp-links .btn{min-height:44px}
+.rhwp-figure{margin:12px 0 16px}
+.rhwp-figure a{display:inline-block;max-width:100%;vertical-align:top}
+.rhwp-figure img{display:block;width:auto;max-width:100%;height:auto;border:1px solid var(--line);border-radius:9px}
+.rhwp-figure figcaption{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.5}
+#rhwp code{overflow-wrap:anywhere}
+#rhwp-download{scroll-margin-top:85px}
 </style></head><body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="wrap">
@@ -359,7 +368,7 @@ section h3:not(:has(.c)){margin-top:28px}
 <p class="kicker">부산보건고등학교 교원 AI 연수 · 2회차 · 가. AI 활용 기초 실습 2 · 2026. 12. 3.(목) 13:30~16:30</p>
 <h1>Claude Code로 내 교과 수업 · 평가 자료</h1>
 <p class="lead">회색 박스의 <b>복사하기</b>를 누르고 Claude에 붙여 넣으면 돼요. 기본 STEP이 끝나면 <b>학과별 예시</b>와 <b>추가 실습</b>으로 내 업무에 한 번 더 써 봅니다.</p>
-<div class="cta"><a class="btn btn-pri" href="#p1">실습 ①부터 시작</a><a class="btn btn-ghost" href="#today">오늘 순서 보기</a><a class="btn btn-ghost" href="slides.html">발표 슬라이드</a>
+<div class="cta"><a class="btn btn-pri" href="#p1">실습 ①부터 시작</a><a class="btn btn-ghost" href="#today">오늘 순서 보기</a><a class="btn btn-ghost" href="#rhwp-download">RHWP 다운로드 안내</a><a class="btn btn-ghost" href="slides.html">발표 슬라이드</a>
 <a class="btn btn-ghost" href="class.pdf" target="_blank" rel="noopener">강의안 PDF</a>
 <a class="btn btn-ghost" href="downloads/practice.zip" download="AI연수_가2.zip">연습용 단원자료 (ZIP)</a></div>
 </div>
@@ -367,11 +376,11 @@ section h3:not(:has(.c)){margin-top:28px}
 </div></div>
 <div class="wrap body">
 <div class="side">
-<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">순서</h2><ol><li><a href="#today"><i>0</i>오늘 순서 한눈에</a></li><li><a href="#i1"><i>i</i>채팅과 Claude Code의 차이 — 시연</a></li><li><a href="#p1"><i>①</i>어제 복습 점검 새 폴더 열기</a></li><li><a href="#p2"><i>②</i>단원 수업 자료 개념 요약 · 사례 · 체크</a></li><li><a href="#p3"><i>③</i>평가 자료 수준별 문항 · 해설 · 채점 기</a></li><li><a href="#p4"><i>④</i>폴더마다 다른 규칙 교과 규칙 파일 · 공유</a></li><li><a href="#end"><i>✓</i>오늘 정리 · 다음 준비</a></li><li><a href="#stuck"><i>?</i>막혔을 때</a></li></ol></nav>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">순서</h2><ol><li><a href="#today"><i>0</i>오늘 순서 한눈에</a></li><li><a href="#i1"><i>i</i>채팅과 Claude Code의 차이 — 시연</a></li><li><a href="#p1"><i>①</i>어제 복습 점검 새 폴더 열기</a></li><li><a href="#p2"><i>②</i>단원 수업 자료 개념 요약 · 사례 · 체크</a></li><li><a href="#rhwp"><i>한</i>RHWP로 한글 문서 만들기</a></li><li><a href="#p3"><i>③</i>평가 자료 수준별 문항 · 해설 · 채점 기</a></li><li><a href="#p4"><i>④</i>폴더마다 다른 규칙 교과 규칙 파일 · 공유</a></li><li><a href="#end"><i>✓</i>오늘 정리 · 다음 준비</a></li><li><a href="#stuck"><i>?</i>막혔을 때</a></li></ol></nav>
 <div class="mine"><h2>오늘 할 일</h2><ul class="check" id="todo"><li><label><input type="checkbox" data-t="t1"><span><a href="#i1" style="color:inherit;text-decoration:none">설명 채팅과 Claude Code의 차이 — 시연</a></span></label></li><li><label><input type="checkbox" data-t="t2"><span><a href="#p1" style="color:inherit;text-decoration:none">① 어제 복습 점검 새 폴더 열기</a></span></label></li><li><label><input type="checkbox" data-t="t3"><span><a href="#p2" style="color:inherit;text-decoration:none">② 단원 수업 자료 개념 요약 · 사례 · 체크</a></span></label></li><li><label><input type="checkbox" data-t="t4"><span><a href="#p3" style="color:inherit;text-decoration:none">③ 평가 자료 수준별 문항 · 해설 · 채점 기</a></span></label></li><li><label><input type="checkbox" data-t="t5"><span><a href="#p4" style="color:inherit;text-decoration:none">④ 폴더마다 다른 규칙 교과 규칙 파일 · 공유</a></span></label></li></ul><p class="priv">체크는 이 기기에만 저장돼요.</p></div>
 </div>
 <main id="main" tabindex="-1">
-<details class="toc-m"><summary>순서 펼치기</summary><ol><li><a href="#today">오늘 순서 한눈에</a></li><li><a href="#i1">채팅과 Claude Code의 차이 — 시연</a></li><li><a href="#p1">어제 복습 점검 새 폴더 열기</a></li><li><a href="#p2">단원 수업 자료 개념 요약 · 사례 · 체크</a></li><li><a href="#p3">평가 자료 수준별 문항 · 해설 · 채점 기</a></li><li><a href="#p4">폴더마다 다른 규칙 교과 규칙 파일 · 공유</a></li><li><a href="#end">오늘 정리 · 다음 준비</a></li><li><a href="#stuck">막혔을 때</a></li></ol></details>
+<details class="toc-m"><summary>순서 펼치기</summary><ol><li><a href="#today">오늘 순서 한눈에</a></li><li><a href="#i1">채팅과 Claude Code의 차이 — 시연</a></li><li><a href="#p1">어제 복습 점검 새 폴더 열기</a></li><li><a href="#p2">단원 수업 자료 개념 요약 · 사례 · 체크</a></li><li><a href="#rhwp">RHWP로 한글 문서 만들기</a></li><li><a href="#p3">평가 자료 수준별 문항 · 해설 · 채점 기</a></li><li><a href="#p4">폴더마다 다른 규칙 교과 규칙 파일 · 공유</a></li><li><a href="#end">오늘 정리 · 다음 준비</a></li><li><a href="#stuck">막혔을 때</a></li></ol></details>
 <section id="today" aria-labelledby="today-h"><span class="sec-label"><span class="num">0</span>13:30 ~ 16:30</span><h2 class="sec" id="today-h">오늘 순서 한눈에</h2><p class="sec-sum">설명은 짧게, 나머지는 <b>이 페이지를 위에서부터 따라 하는 실습</b>이에요.</p><h3>오늘 3시간이 끝나면</h3><p>「AI연수_가2」 폴더 하나에 내 교과 자료 묶음이 파일로 남습니다</p><div class="cards"><div class="card"><b>① 단원 수업 자료 (워드)</b><p>핵심 개념 5개 · 개념별 실생활 사례 · 실습 체크리스트</p></div><div class="card"><b>② 수준별 문항 (워드)</b><p>상 · 중 · 하 9문항 + 해설 A형 · B형 변형 세트</p></div><div class="card"><b>③ 채점 기준표 (엑셀)</b><p>평가 요소 × 등급 수행평가에 바로 쓰는 표</p></div><div class="card"><b>④ 내 교과 규칙 파일</b><p><b>CLAUDE.md</b> — 학년 · 성취기준 표기 · 문항 형식 · 말투를 기억</p></div></div><h3>오늘 시간표</h3><p>13:30 ~ 16:30 · 쉬는 시간 10분 포함</p><div class="tbl"><table><thead><tr><th>시간</th><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>13:30~13:45</td><td>설명 15분</td><td>채팅과 Claude Code의 차이 — 감염관리 단원 10분 시연</td></tr><tr><td>13:45~13:55</td><td>실습 ① 10분</td><td>어제 복습 점검 — 새 폴더 「AI연수_가2」 열기 · 권한 표</td></tr><tr><td>13:55~14:55</td><td>실습 ② 60분</td><td>단원 수업 자료 — 개념 요약 · 사례 · 체크리스트 (워드)</td></tr><tr><td>14:55~15:05</td><td>쉬는 시간</td><td></td></tr><tr><td>15:05~16:00</td><td>실습 ③ 55분</td><td>평가 자료 — 수준별 문항 · 해설 · 채점 기준표 (엑셀)</td></tr><tr><td>16:00~16:30</td><td>실습 ④ 25분 + 정리</td><td>CLAUDE.md 규칙 파일 · 다시 시켜 확인 · 페스타 자료 선정</td></tr></tbody></table></div><h3>시작 전 준비물 체크</h3><ol class="steps"><li><b>Claude 데스크톱 앱 </b>설치 + 본인 구글 계정 · 팀 로그인</li><li>바탕화면 폴더 <b> 「AI연수_가2」 </b>+ 그 안에 <b>내 교과 단원 자료 1개</b> (PDF)</li><li>단원 자료가 없으면 → <b><a href="downloads/practice.zip" download="AI연수_가2.zip">연습용 단원자료 ZIP 내려받기</a></b> → 우클릭 <b>모두 압축 풀기</b> → 안의 <b>「연습용_감염관리_단원자료.md」</b>를 내 「AI연수_가2」 폴더에 복사</li><li>이 강의안 (복사용)</li></ol><div class="note warn"><b>⚠ 주의</b><span>오늘 여는 폴더는 「AI연수_가2」 하나만 — 업무 폴더 · 바탕화면 전체 · 문서 폴더를 통째로 열지 않습니다</span></div><h3>오늘 나오는 낱말 정리</h3><div class="tbl"><table><thead><tr><th>낱말</th><th>뜻</th></tr></thead><tbody><tr><td>Claude Code</td><td>내 컴퓨터 <b>폴더 안 파일</b>을 읽고 · 만들고 · 고치는 Claude — 팀 플랜으로 사용</td></tr><tr><td>Code 탭</td><td>Claude 데스크톱 앱에서 Claude Code를 쓰는 화면</td></tr><tr><td>작업 폴더</td><td>Claude Code가 들어가서 일하는 폴더 — 오늘은 「AI연수_가2」</td></tr><tr><td>권한 요청</td><td>파일을 만들거나 고치기 전에 Claude가 「해도 될까요?」 묻는 창</td></tr><tr><td>CLAUDE.md</td><td>작업 폴더에 두는 <b>규칙 파일</b> — Claude Code가 매번 먼저 읽음</td></tr><tr><td>.docx / .xlsx / .csv</td><td>워드 파일 / 엑셀 파일 / 엑셀에서 열리는 쉼표 구분 표 파일</td></tr></tbody></table></div></section><section id="i1" aria-labelledby="i1-h"><span class="sec-label"><span class="num">i</span>설명 · 15분</span><h2 class="sec" id="i1-h">채팅과 Claude Code의 차이 — 시연</h2><p class="sec-sum"><b>13:30</b> 어제 복습 — 묻기 · 맡기기 · 위임하기 · <b>13:35</b> 감염관리 단원 자료로 파일 3개 시연 (10분) · <b>13:44</b> 시연 끝 1분 — AI 초안 → 교사 검토 원칙</p><h3>어제는 메모장 한 장, 오늘은 수업 · 평가 자료 묶음</h3><p>같은 Claude Code — 오늘은 워드 · 엑셀 파일로, 내 교과 단원 하나를 끝까지</p><div class="cards"><div class="card"><b>어제 (1회차)</b><p>· 「내AI비서」 폴더 · 비서 팀 · 수업 아이디어 · 자료 요약을 <u>메모장(.md)</u> 파일로 · 요청 하나 = 파일 하나</p></div><div class="card"><b>오늘 (2회차)</b><p>· 「AI연수_가2」 폴더 · <u>내 교과 단원 자료</u> · 수업 자료 · 문항(<u>워드</u>) · 채점 기준표(<u>엑셀</u>) · 「여기 고쳐서 다시 저장」도 말로 · 이 폴더 전용 <u>교과 규칙 파일</u></p></div></div><div class="note key"><b>핵심</b><span>어제가 「비서 팀 꾸리기」였다면 오늘은 <b>「내 교과 단원 하나를 수업 · 평가 자료로 완성」</b></span></div><h3>시연 · 감염관리 단원 자료로 파일 3개 만들기 · 10분</h3><p>선생님은 따라 하지 않고 강사 화면만 보세요 — 실습 ①부터 똑같이 직접 해 봅니다</p><div class="note tip"><b>흐름</b><span>① 폴더 열기 AI연수_가2 → ② 내용 물어보기 자료 읽기</span></div><div class="note tip"><b>흐름</b><span>파일 1 수업 자료 워드 → 파일 2 평가 문항 9개 워드 → 파일 3 채점 기준표 엑셀</span></div><div class="note tip"><b>시연에서 볼 것</b><span>· Claude가 「파일 만들어도 될까요?」 묻는 장면<br/>· 폴더에 파일이 하나씩 생기는 장면<br/>· 「3번 문항 고쳐서 다시 저장」 하는 장면</span></div><div class="note tip"><b>AI 초안 → 교사 검토</b><span>· 교육과정 범위 밖 내용은 없는가<br/>· 틀린 사실 · 숫자는 없는가<br/>· 우리 학생 수준에 맞는가</span></div></section><section id="p1" aria-labelledby="p1-h"><span class="sec-label"><span class="num">①</span>실습 ① · 10분</span><h2 class="sec" id="p1-h">어제 복습 점검 새 폴더 열기</h2><p class="sec-sum"><b>STEP 1~2</b> 어제처럼 Code 탭 → 새 폴더 「AI연수_가2」 · <b>STEP 3</b> 첫 지시 — 이 폴더에 뭐가 있어? · <b>STEP 4</b> 권한 표 — 오늘은 「명령 실행」이 하나 더</p><h3><span class="c">1~2</span> 어제처럼 Code 탭 → 새 폴더 「AI연수_가2」</h3><ol class="steps"><li>Claude 앱 → <b>Code</b> 탭 → <b>＋ 새 세션</b> (어제 1회차 STEP 2와 같음)</li><li><b>폴더 선택</b> → 바탕 화면 → <b>AI연수_가2</b> (어제 「내AI비서」가 아님!)</li><li>실행 위치 <b>로컬(내 컴퓨터)</b> · 화면에 「AI연수_가2」 이름 확인</li><li>폴더 안에 <b>내 교과 단원 자료 1개</b>가 있는지 탐색기로 확인</li></ol><div class="note warn"><b>⚠ 폴더가 바뀌면 비서도 바뀝니다</b><span>— 어제 「내AI비서」의 비서 팀 규칙은 오늘 폴더에선 읽지 않아요 (실습 ④에서 이 폴더 전용 규칙을 만듭니다)</span></div><div class="note ok"><b>✅ 성공</b><span>화면에 「AI연수_가2」 폴더 이름이 표시된다</span></div><div class="note warn"><b>🆘 막히면</b><span>어제 설치가 안 끝났으면 → 1회차 강의안 STEP 1~2 · 보조강사 · 폴더가 안 보이면 <b>OneDrive → 바탕 화면 → AI연수_가2</b></span></div><h3><span class="c">◆</span> 내 학과 연습용 단원 자료 만들기 <span class="tag-s" style="color:var(--pri-t);background:var(--pri-l)">학과별 예시 · 택 1</span></h3><p>단원 자료가 없을 때 · Code 탭 · 폴더 「AI연수_가2」 · 내 학과 하나 골라서</p><div class="pbox"><div class="pbox-h"><span>보건간호과 · 택 1</span><button class="copy" type="button">복사하기</button></div><pre>보건간호과 2학년 &#x27;활력징후 측정&#x27; 단원의 연습용 수업 자료를 &#x27;연습용_활력징후_단원자료.md&#x27;로 만들어 줘.
 - 학습 목표 3개, 핵심 개념(체온·맥박·호흡·혈압의 정상 범위와 측정 방법·주의점), 측정 순서, 자주 하는 실수
 - 정상 범위 숫자는 간호학 교과서 수준의 일반적인 값으로, 맨 위에 &#x27;연수 연습용 — 교과서와 대조 필요&#x27; 표시</pre></div><div class="pbox"><div class="pbox-h"><span>푸드디저트과 · 택 1</span><button class="copy" type="button">복사하기</button></div><pre>푸드디저트과 1학년 &#x27;제과 기초 — 파운드케이크&#x27; 단원의 연습용 수업 자료를 &#x27;연습용_파운드케이크_단원자료.md&#x27;로 만들어 줘.
@@ -387,7 +396,65 @@ section h3:not(:has(.c)){margin-top:28px}
 - 개념 3의 사례를 병원 실습 상황으로 바꿔 줘
 - 개념 5 설명에서 &#x27;○○○&#x27; 부분은 교과서 p.○ 내용과 다르니 교과서 표현으로 고쳐 줘
 - 체크리스트를 실습 순서대로 다시 배열해 줘
-같은 파일에 덮어써서 저장해 줘.</pre></div><ol class="steps"><li>내가 찾은 문제로 바꿔서 보내기</li><li>워드가 열려 있으면 <b>먼저 닫기</b> (열려 있으면 저장 실패)</li><li>다시 열어 고쳐졌는지 확인</li></ol><div class="note ok"><b>✅ 성공</b><span>다시 연 파일에 요청한 3곳이 반영되어 있다</span></div><div class="note warn"><b>🆘 막히면</b><span>「파일이 사용 중」 오류 → 워드 창을 모두 닫고 「다시 저장해 줘」</span></div><h3><span class="c">8</span> 우리 학과 · 교과 버전으로</h3><div class="tbl"><table><thead><tr><th>교과 · 학과</th><th>단원 예</th><th>한 줄 추가 지시</th></tr></thead><tbody><tr><td>보건간호과</td><td>간호 술기 · 감염관리</td><td>「술기 순서를 번호로, 각 단계 주의점 1줄씩」</td></tr><tr><td>푸드디저트과</td><td>제과 공정 · 식품위생</td><td>「공정별 온도 · 시간을 표로, 위생 체크 항목 포함」</td></tr><tr><td>IT경영과</td><td>경영 사례 · 회계 기초</td><td>「실제 기업 이름 대신 가상 회사 사례로」</td></tr><tr><td>일반 교과 (국 · 영 · 수 · 사 · 과)</td><td>단원 요약 · 서술형 대비</td><td>「서술형으로 자주 묻는 개념에 ★ 표시」</td></tr></tbody></table></div><div class="note tip"><b>참고</b><span>빨리 끝난 선생님 · 같은 폴더에 다른 단원 PDF를 넣고 「02_수업자료로 같은 형식」 한 줄로 두 번째 자료 만들기</span></div><h3><span class="c">②-A</span> 다른 단원으로 하나 더 — 같은 형식 한 줄 <span class="tag-s" style="color:var(--pri-t);background:var(--pri-l)">추가 실습</span></h3><ol class="steps"><li>같은 폴더에 다른 단원 PDF 넣기 (또는 학과별 예시로 연습 자료 하나 더)</li><li>아래 한 줄 보내기</li></ol><div class="pbox"><div class="pbox-h"><span>한 줄</span><button class="copy" type="button">복사하기</button></div><pre>새로 넣은 단원 자료로 01_수업자료와 같은 형식의 02_수업자료를 만들어 줘.</pre></div><div class="note tip"><b>14:55 ~ 15:05</b><span><b>쉬는 시간 10분</b> — 수업 자료가 아직 안 끝났으면 쉬는 시간 뒤 보조강사가 도와드립니다</span></div></section><section id="p3" aria-labelledby="p3-h"><span class="sec-label"><span class="num">③</span>실습 ③ · 55분</span><h2 class="sec" id="p3-h">평가 자료 수준별 문항 · 해설 · 채점 기준표</h2><p class="sec-sum"><b>STEP 9</b> 상 · 중 · 하 9문항 + 해설 (워드) · <b>STEP 10</b> 수행평가 채점 기준표 (엑셀) · <b>STEP 11</b> A형 · B형 변형 세트 · <b>STEP 12</b> AI 초안 → 교사 검토 체크</p><h3><span class="c">9</span> 수준별 문항 9개 + 해설</h3><div class="pbox"><div class="pbox-h"><span>복사해서 붙여넣기</span><button class="copy" type="button">복사하기</button></div><pre>같은 단원 자료로 평가 문항을 만들어 줘. 파일 이름: 02_평가문항_[단원명].docx
+같은 파일에 덮어써서 저장해 줘.</pre></div><ol class="steps"><li>내가 찾은 문제로 바꿔서 보내기</li><li>워드가 열려 있으면 <b>먼저 닫기</b> (열려 있으면 저장 실패)</li><li>다시 열어 고쳐졌는지 확인</li></ol><div class="note ok"><b>✅ 성공</b><span>다시 연 파일에 요청한 3곳이 반영되어 있다</span></div><div class="note warn"><b>🆘 막히면</b><span>「파일이 사용 중」 오류 → 워드 창을 모두 닫고 「다시 저장해 줘」</span></div><h3><span class="c">8</span> 우리 학과 · 교과 버전으로</h3><div class="tbl"><table><thead><tr><th>교과 · 학과</th><th>단원 예</th><th>한 줄 추가 지시</th></tr></thead><tbody><tr><td>보건간호과</td><td>간호 술기 · 감염관리</td><td>「술기 순서를 번호로, 각 단계 주의점 1줄씩」</td></tr><tr><td>푸드디저트과</td><td>제과 공정 · 식품위생</td><td>「공정별 온도 · 시간을 표로, 위생 체크 항목 포함」</td></tr><tr><td>IT경영과</td><td>경영 사례 · 회계 기초</td><td>「실제 기업 이름 대신 가상 회사 사례로」</td></tr><tr><td>일반 교과 (국 · 영 · 수 · 사 · 과)</td><td>단원 요약 · 서술형 대비</td><td>「서술형으로 자주 묻는 개념에 ★ 표시」</td></tr></tbody></table></div><div class="note tip"><b>참고</b><span>빨리 끝난 선생님 · 같은 폴더에 다른 단원 PDF를 넣고 「02_수업자료로 같은 형식」 한 줄로 두 번째 자료 만들기</span></div><h3><span class="c">②-A</span> 다른 단원으로 하나 더 — 같은 형식 한 줄 <span class="tag-s" style="color:var(--pri-t);background:var(--pri-l)">추가 실습</span></h3><ol class="steps"><li>같은 폴더에 다른 단원 PDF 넣기 (또는 학과별 예시로 연습 자료 하나 더)</li><li>아래 한 줄 보내기</li></ol><div class="pbox"><div class="pbox-h"><span>한 줄</span><button class="copy" type="button">복사하기</button></div><pre>새로 넣은 단원 자료로 01_수업자료와 같은 형식의 02_수업자료를 만들어 줘.</pre></div><div class="note tip"><b>14:55 ~ 15:05</b><span><b>쉬는 시간 10분</b> — 수업 자료가 아직 안 끝났으면 쉬는 시간 뒤 보조강사가 도와드립니다</span></div></section>
+<section id="rhwp" aria-labelledby="rhwp-h">
+  <span class="sec-label">추가 실습 · Windows x64</span>
+  <h2 class="sec" id="rhwp-h">RHWP로 한글 문서 만들기</h2>
+  <p class="sec-sum">RHWP는 한글 문서를 읽고 쓰는 오픈소스 도구입니다. 이 교안은 RHWP v0.9.1로 메모에서 새 <code>.hwpx</code>를 만들고 <code>.hwp</code>로도 저장하는 과정을 보여줍니다.</p>
+
+  <h3 id="rhwp-download">RHWP 다운로드와 실행 확인</h3>
+  <p class="rhwp-links">
+    <a class="btn btn-pri" href="https://github.com/edwardkim/rhwp/releases/tag/v0.9.1" target="_blank" rel="noopener">공식 배포 페이지</a>
+    <a class="btn btn-ghost" href="https://github.com/edwardkim/rhwp/releases/download/v0.9.1/rhwp-v0.9.1-windows-x86_64.zip">Windows x64 ZIP 받기</a>
+    <a href="https://github.com/edwardkim/rhwp/blob/v0.9.1/LICENSE" target="_blank" rel="noopener">MIT 라이선스</a>
+  </p>
+  <ol class="steps">
+    <li><b>Windows ZIP 받기.</b> 공식 배포 페이지 아래쪽의 <b>Assets</b>를 펼치고 <code>rhwp-v0.9.1-windows-x86_64.zip</code>을 누릅니다.
+      <figure class="rhwp-figure">
+        <a href="images/rhwp/download-assets.jpg" target="_blank" rel="noopener"><img src="images/rhwp/download-assets.jpg" width="610" height="390" loading="lazy" alt="GitHub Assets 목록에서 위에서 다섯 번째에 있는 rhwp-v0.9.1-windows-x86_64.zip"></a>
+        <figcaption>GitHub 배포 화면. 이미지를 누르면 크게 볼 수 있습니다.</figcaption>
+      </figure>
+    </li>
+    <li><b>압축 풀기.</b> 파일 탐색기에서 ZIP을 오른쪽 클릭하고 <b>모두 압축 풀기</b> 또는 <b>모두 추출</b>을 선택합니다. 압축을 푼 곳에서 <code>rhwp</code> 폴더를 열면 <code>rhwp.exe</code>가 있습니다.</li>
+    <li><b>버전 확인하기.</b> <code>rhwp.exe</code>가 있는 폴더의 빈 곳을 오른쪽 클릭하고 <b>터미널에서 열기</b>를 선택합니다. 맨 아래 명령을 입력해 <code>rhwp v0.9.1</code>이 나오면 준비가 끝납니다.</li>
+  </ol>
+  <div class="pbox">
+    <div class="pbox-h"><span>버전 확인 명령</span><button class="copy" type="button">복사하기</button></div>
+    <pre>.\rhwp.exe --version</pre>
+  </div>
+
+  <h3>새 한글 문서 만들기</h3>
+  <p>실습 날짜, 대상, 활동을 AI에 주면 제목·본문·표에 들어갈 내용을 정리할 수 있습니다. 아래 예제는 그 내용을 RHWP가 읽을 수 있는 JSON으로 저장해 둔 파일입니다.</p>
+  <p class="rhwp-links">
+    <a class="btn btn-ghost" href="downloads/rhwp-operation-plan.json" download>예제 입력 파일 (JSON)</a>
+    <a class="btn btn-ghost" href="downloads/rhwp-operation-plan.hwpx" download>완성 예시 (HWPX)</a>
+    <a class="btn btn-ghost" href="downloads/rhwp-operation-plan.hwp" download>완성 예시 (HWP)</a>
+  </p>
+  <p>예제 JSON을 <code>rhwp.exe</code>와 같은 폴더에 넣고, 같은 터미널에서 아래 명령을 한 줄씩 실행합니다. 출력 파일은 그 폴더에 저장됩니다.</p>
+  <div class="pbox">
+    <div class="pbox-h"><span>HWPX 만들기 · HWP 변환</span><button class="copy" type="button">복사하기</button></div>
+    <pre>.\rhwp.exe scaffold .\rhwp-operation-plan.json -o .\감염관리_운영계획.hwpx
+.\rhwp.exe convert .\감염관리_운영계획.hwpx .\감염관리_운영계획.hwp --verify --verify-pages</pre>
+  </div>
+  <figure class="rhwp-figure">
+    <a href="images/rhwp/operation-plan.png" target="_blank" rel="noopener"><img src="images/rhwp/operation-plan.png" width="568" height="470" loading="lazy" alt="제목과 결재란, 운영 개요, 세부 일정표가 있는 보건간호과 감염관리 실습 운영계획서"></a>
+    <figcaption>RHWP로 만든 뒤 한글에서 연 완성 예시. 결재란 셀 병합과 표 너비를 추가로 적용했습니다.</figcaption>
+  </figure>
+  <div class="note key">
+    <b>학교 지정 양식</b><span>원본의 사본에 지정된 칸만 채운 뒤, 한글에서 전체 쪽을 열어 표 너비, 병합 셀, 쪽 나눔을 대조합니다.</span>
+  </div>
+
+  <h3>웹 편집기에서 예제 열기</h3>
+  <p>학교 PC에서 ZIP 다운로드나 실행이 제한되면, 위의 완성 예시를 받아 공식 RHWP 웹 편집기의 <b>파일 → 열기</b>에서 열어 봅니다. 예제의 대상 인원이나 일정을 수정하고 <b>파일 → HWPX 형식으로 저장</b>을 눌러 새 파일을 만들어 보세요.</p>
+  <p class="rhwp-links">
+    <a class="btn btn-ghost" href="https://edwardkim.github.io/rhwp/" target="_blank" rel="noopener">공식 RHWP 웹 편집기</a>
+  </p>
+  <figure class="rhwp-figure">
+    <a href="images/rhwp/studio-open.jpg" target="_blank" rel="noopener"><img src="images/rhwp/studio-open.jpg" width="675" height="407" loading="lazy" alt="공식 RHWP 웹 편집기의 파일 메뉴에서 열기와 HWPX 형식으로 저장 항목이 보이는 화면"></a>
+    <figcaption>RHWP 웹 편집기의 파일 메뉴.</figcaption>
+  </figure>
+</section>
+<section id="p3" aria-labelledby="p3-h"><span class="sec-label"><span class="num">③</span>실습 ③ · 55분</span><h2 class="sec" id="p3-h">평가 자료 수준별 문항 · 해설 · 채점 기준표</h2><p class="sec-sum"><b>STEP 9</b> 상 · 중 · 하 9문항 + 해설 (워드) · <b>STEP 10</b> 수행평가 채점 기준표 (엑셀) · <b>STEP 11</b> A형 · B형 변형 세트 · <b>STEP 12</b> AI 초안 → 교사 검토 체크</p><h3><span class="c">9</span> 수준별 문항 9개 + 해설</h3><div class="pbox"><div class="pbox-h"><span>복사해서 붙여넣기</span><button class="copy" type="button">복사하기</button></div><pre>같은 단원 자료로 평가 문항을 만들어 줘. 파일 이름: 02_평가문항_[단원명].docx
 - 상·중·하 각 3문항, 총 9문항 (5지선다 6개 + 서술형 3개, 서술형은 수준별 1개씩)
 - 문항마다 [수준] [관련 성취기준 또는 개념] 표시
 - 선택형은 매력적인 오답 선지로, 정답이 한쪽 번호에 몰리지 않게
